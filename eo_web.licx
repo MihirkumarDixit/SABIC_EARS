@@ -1,0 +1,29 @@
+<license>
+    <licenseId>3708738016</licenseId>
+    <licensee></licensee>
+    <allow>
+        <add type="Menu" version="8.0" />
+        <add type="SlideMenu" version="8.0" />
+        <add type="TabStrip" version="8.0" />
+        <add type="TreeView" version="8.0" />
+        <add type="MultiPage" version="8.0" />
+        <add type="Calendar" version="8.0" />
+        <add type="Callback" version="8.0" />
+        <add type="AJAXUploader" version="8.0" />
+        <add type="Dialog" version="8.0" />
+        <add type="Splitter" version="8.0" />
+        <add type="MaskedEdit" version="8.0" />
+        <add type="Grid" version="8.0" />
+        <add type="ColorPicker" version="8.0" />
+        <add type="SpellChecker" version="8.0" />
+        <add type="Editor" version="8.0" />
+        <add type="ImageZoom" version="8.0" />
+        <add type="Downloader" version="8.0" />
+        <add type="Floater" version="8.0" />
+        <add type="Slide" version="8.0" />
+        <add type="Flyout" version="8.0" />
+        <add type="EditableLabel" version="8.0" />
+    </allow>
+    <orderInfo date="6/28/2011" version="8" />
+    <signature>8Tata03Lfr0uMOdoJiusig==</signature>
+</license>

@@ -1,0 +1,36 @@
+﻿.text {
+    font-family: Verdana;
+    font-size: 10pt;
+    color: Navy;
+}
+
+.ctr {
+    font-family: Verdana;
+    font-size: 10pt;
+}
+
+.head {
+    font-family: Verdana;
+    font-size: 14pt;
+    /*font-weight: bold;*/
+    color: Orange;
+}
+
+.top_head {
+    font-family: Verdana;
+    font-size: 16pt;
+    /*font-weight: bold;*/
+    color: Blue;
+}
+
+.foot {
+    font-family: Verdana;
+    font-size: 10pt;
+}
+
+.button1 {
+    width: 100px;
+    height: 30px;
+    font-family: Verdana;
+    font-size: 10pt;
+}

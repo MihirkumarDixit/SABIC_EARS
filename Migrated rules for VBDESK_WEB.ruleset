@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RuleSet Name="Migrated rules for VBDESK_WEB.ruleset" Description="This rule set was created from the CodeAnalysisRules property for the &quot;Release (x86)&quot; configuration in project &quot;D:\MihirDixit\SABIC\Employee Attendance System 2010\EmployeeAttendanceSyatem\VBDESK_WEB.vbproj&quot;." ToolsVersion="10.0">
+  <RuleHintPaths>
+    <Path>c:\Program Files\Microsoft Visual Studio 8\Team Tools\Static Analysis Tools\FxCop\\rules</Path>
+  </RuleHintPaths>
+</RuleSet>

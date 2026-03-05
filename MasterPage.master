@@ -1,0 +1,126 @@
+﻿<%@ Master Language="VB" Inherits="VBDESK_WEB.MasterPage" Codebehind="MasterPage.master.vb" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" >
+
+<head id="HEAD1" runat="server">
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+<!-- Mimic Internet Explorer 9 -->
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE9" /> 
+
+<title>Attendance Recording System</title>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<link href="default.css" rel="stylesheet" type="text/css" />
+ <link href="style.css" rel="stylesheet" type="text/css" />
+
+     <script type="text/javascript">
+        function clock(){
+            var date = new Date()
+            var year = date.getFullYear()
+            var month = date.getMonth()
+            var day = date.getDate()
+            var hour = date.getHours()
+            var minute = date.getMinutes()
+            var second = date.getSeconds()
+            var months = new Array("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+            var monthname = months[month]
+            if (hour > 12){
+                hour = hour - 12
+            }
+            if (minute < 10){
+                minute = "0" + minute
+            }
+            if (second < 10){
+                second = "0" + second
+            }
+            document.title = "      " + monthname + " - " + day + ", " + year + " - " + hour + ":" + minute + ":" + second
+            setTimeout("clock()", 1000)
+        }
+        function maximizeWindow(){
+            if (window.screen){
+                this.moveTo(0, 0);
+                this.resizeTo(screen.availWidth,screen.availHeight)
+            }
+        }
+        function head_title() {
+            document.title="Employee Attendance Recording System"
+        }
+    </script>
+</head>
+
+<body onload="maximizeWindow();head_title()" > 
+<%--<body onload="clock();maximizeWindow();" > --%>
+    <%--<body onload="maximizeWindow();ShowCurrentTime();" >--%>
+    <form id="form1" runat="server" >
+        <div style="text-align: center; ">
+            <table style="width: 100%;">
+                <tr>
+                    <td style="height: 40px" align="center">
+                        <asp:Label ID="Label1" runat="server" CssClass="top_head" Text="Employee Attendance System"></asp:Label>&nbsp;</td>
+                </tr>
+                <tr>
+                    <td style="height: 40px" align="center">
+                        <table style="width: 100%; height: 100%">
+                            <tr>
+                                <td style="width: 33%" align="center">
+                                    <asp:Label ID="Label4" runat="server" CssClass="text" Text="Date : " Visible="False"></asp:Label>
+                        <asp:Label ID="lbl_date" runat="server" Text="Label" CssClass="text" Visible="False" ></asp:Label></td>
+                                <td style="width: 34%" align="center">
+                                    <asp:Label ID="Label3" runat="server" CssClass="text" Text="User Name : " Enabled="False" Visible="False"></asp:Label>
+                                    <asp:Label ID="lbl_username" runat="server" CssClass="text" Text="Label" Enabled="False" Visible="False"></asp:Label>
+                                </td>
+                                <td style="width: 33%" align="center">
+                                    <asp:Label ID="Label5" runat="server" CssClass="text" Text="Time : " Visible="False"></asp:Label>
+                        <asp:Label ID="lbl_time" runat="server" text="mihir" CssClass="text" Visible="False" ></asp:Label></td>
+                            </tr>
+                        </table>
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border-top-width: 1px; border-left-width: 1px; border-left-color: black; border-bottom-width: 1px; border-bottom-color: black; border-top-color: black; border-right-width: 1px; border-right-color: black; height: 430px; vertical-align: top; background-position: center bottom; background-attachment: fixed; background-repeat: no-repeat;" 
+                        align="center">
+                    <asp:contentplaceholder id="ContentPlaceHolder1" runat="server" ></asp:contentplaceholder>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border-top-width: 1px; border-left-width: 1px; border-left-color: black;
+                        border-bottom-width: 1px; border-bottom-color: black; border-top-color: black;
+                        border-right-width: 1px; border-right-color: black">
+                        <table class="text" style="width: 100%; height: 25px">
+                            <tr>
+                                <td align="right" style="width: 20%">
+                                </td>
+                                <td rowspan="2" style="width: 30%; text-align: left">
+                                    <asp:Label ID="Label2" runat="server" CssClass="foot" Text="Designed by"></asp:Label><br />
+                                    <asp:HyperLink ID="HyperLink2" runat="server" CssClass="foot" ForeColor="Navy" NavigateUrl="http://www.accesscomputech.in/"
+                                        Target="_blank" Text="Access Computech Ltd"></asp:HyperLink><br />
+                                    <asp:Label ID="Label6" runat="server" CssClass="foot" Text="504/6, GIDC, Makarpura,"></asp:Label><br />
+                                    <asp:Label ID="Label7" runat="server" CssClass="foot" Text="Vadodara 390 010 (Gujarat) India"></asp:Label></td>
+                                <td align="right" rowspan="2" style="width: 30%">
+                                    <asp:Image ID="Image3" runat="server" Height="80px" ImageUrl="~/images/logo.png"
+                                        Width="150px" /></td>
+                                <td rowspan="2" style="width: 20%; text-align: left">
+                                    <br />
+                                    <asp:Label ID="Label10" runat="server" CssClass="foot" Text="Designed For"></asp:Label><br />
+                                    <asp:HyperLink ID="HyperLink1" runat="server" CssClass="foot" ForeColor="Navy" Target="_blank"
+                                        Text="SABIC Innovative Plastics"></asp:HyperLink><br />
+                                    <asp:Label ID="Label8" runat="server" CssClass="foot" Text="P.O. Jawaharnagar,"></asp:Label><br />
+                                    <asp:Label ID="Label9" runat="server" CssClass="foot" 
+                                        Text="Vadodara 391 320 (Gujarat) India"></asp:Label></td>
+                            </tr>
+                            <tr>
+                                <td align="right" style="width: 20%">
+                                    <asp:Image ID="Image2" runat="server" ImageUrl="~/images/Access log.GIF" /></td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <br />
+        <br />
+    </form>
+</body>
+</html>
